@@ -1,0 +1,53 @@
+{
+  "name": "bb-plugin-clear-context",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "clear",
+    "context",
+    "compact",
+    "thread"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Clear Context",
+    "description": "Clear a thread's context in one click, from a button in the thread header right beside Compact.",
+    "branding": {
+      "icon": "MessageSquareX"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "thread-management",
+    "secondaryCategories": [
+      "memory-and-context"
+    ]
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "jsdom": "^29.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sonner": "^2.0.8",
+    "typescript": "^5.7.0",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gregschwartz/bb-plugin-clear-context.git"
+  },
+  "license": "MIT"
+}
